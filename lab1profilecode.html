@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="th" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ประวัติส่วนตัว — นายภูวนัย คุ่ยจาด (ภู)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">ภ</div>
+        <div class="brand-text">
+          <span class="brand-title">นายภูวนัย คุ่ยจาด</span>
+          <span class="brand-subtitle">ประวัติส่วนตัว · Personal Profile</span>
+        </div>
+      </div>
+
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="สลับโหมดสีหน้าจอ">
+        <span id="themeIcon" aria-hidden="true">🌙</span>
+        <span id="themeLabel">โหมดมืด</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-card" aria-label="ข้อมูลแนะนำตัว">
+      <div class="hero-layout">
+        <div class="avatar-ring">
+          <img src="957929469_1505577051539736_2694375300690268251_n.jpg" alt="รูปโปรไฟล์ของนายภูวนัย คุ่ยจาด" class="avatar-photo">
+        </div>
+
+        <div class="hero-content">
+          <span class="eyebrow">แนะนำประวัติส่วนตัว</span>
+          <h1 class="hero-name">นายภูวนัย คุ่ยจาด</h1>
+          <p class="hero-role">
+            นักศึกษาสาขาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี
+          </p>
+
+          <div class="quick-pills">
+            <span class="quick-pill">ชื่อเล่น <strong>ภู</strong></span>
+            <span class="quick-pill">อายุ <strong>20 ปี</strong></span>
+            <span class="quick-pill">กำลังศึกษา <strong>ชั้นปีที่ 3</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-toolbar">
+      <h2 class="section-heading">รายละเอียดประวัติส่วนตัว</h2>
+      <div class="filter-group" role="group" aria-label="กรองหมวดหมู่ข้อมูล">
+        <button type="button" class="filter-pill is-active" data-filter="all">ทั้งหมด</button>
+        <button type="button" class="filter-pill" data-filter="personal">ข้อมูลส่วนตัว</button>
+        <button type="button" class="filter-pill" data-filter="education">ข้อมูลการศึกษา</button>
+      </div>
+    </div>
+
+    <div class="info-grid">
+      <article class="info-card" data-category="personal">
+        <div class="card-header">
+          <h3 class="card-title">ข้อมูลส่วนตัว</h3>
+          <p class="card-caption">ข้อมูลพื้นฐานส่วนบุคคล</p>
+        </div>
+        <dl class="data-list">
+          <div class="data-row">
+            <dt class="data-label">ชื่อ</dt>
+            <dd class="data-value">นายภูวนัย</dd>
+          </div>
+          <div class="data-row">
+            <dt class="data-label">นามสกุล</dt>
+            <dd class="data-value">คุ่ยจาด</dd>
+          </div>
+          <div class="data-row">
+            <dt class="data-label">ชื่อเล่น</dt>
+            <dd class="data-value">ภู</dd>
+          </div>
+          <div class="data-row">
+            <dt class="data-label">อายุ</dt>
+            <dd class="data-value">20 ปี</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="info-card" data-category="education">
+        <div class="card-header">
+          <h3 class="card-title">ข้อมูลการศึกษา</h3>
+          <p class="card-caption">สถาบันและสาขาวิชาที่กำลังศึกษา</p>
+        </div>
+        <dl class="data-list">
+          <div class="data-row">
+            <dt class="data-label">มหาวิทยาลัย</dt>
+            <dd class="data-value">มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</dd>
+          </div>
+          <div class="data-row">
+            <dt class="data-label">คณะ</dt>
+            <dd class="data-value">คณะวิทยาศาสตร์และเทคโนโลยี</dd>
+          </div>
+          <div class="data-row">
+            <dt class="data-label">สาขาวิชา</dt>
+            <dd class="data-value">สาขาวิทยาการคอมพิวเตอร์</dd>
+          </div>
+          <div class="data-row">
+            <dt class="data-label">ชั้นปี</dt>
+            <dd class="data-value">ชั้นปีที่ 3</dd>
+          </div>
+        </dl>
+      </article>
+    </div>
+
+    <!-- ฟอร์มสำหรับติดต่อ -->
+    <section class="contact-section" aria-labelledby="contactHeading">
+      <div class="contact-card">
+        <div class="card-header">
+          <h2 class="card-title" id="contactHeading">ฟอร์มสำหรับติดต่อ</h2>
+          <p class="card-caption">กรอกข้อมูลให้ครบถ้วนทุกช่องเพื่อส่งข้อความติดต่อ</p>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-error-banner" id="formErrorBanner" role="alert" hidden>
+            กรุณากรอกข้อมูลให้ครบถ้วนทุกช่องก่อนส่งข้อความ
+          </div>
+
+          <div class="form-row-grid">
+            <div class="form-field">
+              <label class="form-label" for="contactName">ชื่อ-นามสกุลผู้ติดต่อ *</label>
+              <input type="text" id="contactName" class="form-input" placeholder="ระบุชื่อ-นามสกุลของคุณ">
+              <p class="field-error" id="errorName" hidden>กรุณากรอกชื่อ-นามสกุลผู้ติดต่อ</p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="contactEmail">อีเมลติดต่อกลับ *</label>
+              <input type="email" id="contactEmail" class="form-input" placeholder="example@email.com">
+              <p class="field-error" id="errorEmail" hidden>กรุณากรอกอีเมลติดต่อกลับให้ครบถ้วน</p>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contactSubject">หัวข้อเรื่อง *</label>
+            <input type="text" id="contactSubject" class="form-input" placeholder="ระบุหัวข้อที่ต้องการติดต่อ">
+            <p class="field-error" id="errorSubject" hidden>กรุณากรอกหัวข้อเรื่อง</p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contactMessage">ข้อความ *</label>
+            <textarea id="contactMessage" class="form-textarea" placeholder="พิมพ์รายละเอียดข้อความที่ต้องการติดต่อ..."></textarea>
+            <p class="field-error" id="errorMessage" hidden>กรุณากรอกข้อความ</p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="submit-btn" id="submitContactBtn">ส่งข้อความ</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alert แจ้งเตือนเมื่อส่งข้อความเสร็จสิ้น -->
+  <div class="alert-backdrop" id="alertBackdrop" hidden>
+    <div class="alert-modal" role="alertdialog" aria-modal="true" aria-labelledby="alertTitle" aria-describedby="alertDesc">
+      <div class="alert-icon" aria-hidden="true">✓</div>
+      <h3 class="alert-title" id="alertTitle">ส่งข้อความเสร็จสิ้น</h3>
+      <p class="alert-desc" id="alertDesc">ระบบตรวจสอบข้อมูลครบถ้วนและส่งข้อความติดต่อเรียบร้อยแล้ว</p>
+      <button type="button" class="alert-ok-btn" id="alertOkBtn">ตกลง</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
